@@ -230,7 +230,7 @@ describe("getStatsWithSource (DASH-06 / INFO-12)", () => {
     revalidateCompanies();
     const { stats, source } = await getStatsWithSource();
     assert.equal(source, "seed");
-    assert.equal(stats.total, 905);
+    assert.equal(stats.total, 1024);
     assert.ok(stats.byStatus["Ada lowongan"] > 0);
   });
 

@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Karir" width="100%">
 </p>
 
-<p align="center">Daftar ini berisi 905 kanal karir resmi perusahaan. Setiap kanal dibuka dan diperiksa langsung di browser, dan dicek ulang berkala. Hasilnya: 587 perusahaan sedang ada lowongan.</p>
+<p align="center">Daftar ini berisi 1024 kanal karir resmi perusahaan. Setiap kanal dibuka dan diperiksa langsung di browser, dan dicek ulang berkala. Hasilnya: 671 perusahaan sedang ada lowongan.</p>
 
 Status tiap perusahaan netral: yang dicatat hanya apakah portalnya sedang ada lowongan, untuk peran apa pun.
 
@@ -30,22 +30,22 @@ Klik logo untuk membuka halaman perusahaan. Daftar lengkap yang terbaru ada di [
 <tr><td align="center" width="50%"><a href="https://karir-adiprmx.vercel.app/perusahaan/330"><img src="https://www.google.com/s2/favicons?domain=fore.coffee&sz=64" width="48" height="48" alt="Fore Coffee"><br>Fore Coffee</a><br>Barista</td><td align="center" width="50%"><a href="https://karir-adiprmx.vercel.app/perusahaan/342"><img src="https://www.google.com/s2/favicons?domain=ranchmarket.jobseeker.software&sz=64" width="48" height="48" alt="Ranch Market &amp; Farmers Market"><br>Ranch Market &amp; Farmers Market</a><br>Operational Cashier</td></tr>
 </table>
 
-<h2 align="center">Hasil cek 905 kanal</h2>
+<h2 align="center">Hasil cek 1024 kanal</h2>
 
-587 dari 905 kanal ada lowongan.
+671 dari 1024 kanal ada lowongan.
 
 <p align="center">
-  <img src="assets/status-bar.svg" alt="Sebaran status 905 perusahaan" width="100%">
+  <img src="assets/status-bar.svg" alt="Sebaran status 1024 perusahaan" width="100%">
 </p>
 
 | Status | Jumlah |
 | --- | --- |
-| Ada lowongan | 587 |
-| Tidak ada lowongan | 207 |
-| Tidak dapat diverifikasi | 44 |
-| Portal tidak bisa dibuka | 67 |
+| Ada lowongan | 671 |
+| Tidak ada lowongan | 211 |
+| Tidak dapat diverifikasi | 71 |
+| Portal tidak bisa dibuka | 71 |
 
-151 perusahaan tidak punya tautan karir. 150 di antaranya masih bisa dilamar lewat kanal lain (email, WhatsApp, atau kontak lain dari sumber resmi). 1 perusahaan tidak punya kanal apa pun karena situs resminya tidak ketemu, dan tautannya tidak ditebak: PT Cintas Sentul Raya (321).
+174 perusahaan tidak punya tautan karir. 173 di antaranya masih bisa dilamar lewat kanal lain (email, WhatsApp, atau kontak lain dari sumber resmi). 1 perusahaan tidak punya kanal apa pun karena situs resminya tidak ketemu, dan tautannya tidak ditebak: PT Cintas Sentul Raya (321).
 
 <h2 align="center">Contoh lowongan yang sedang buka</h2>
 

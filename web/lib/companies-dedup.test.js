@@ -186,10 +186,10 @@ describe("deduplikasi getCompanies() (seed-first)", () => {
     assert.equal(rec.patch.length, 0);
     for (const h of [a, b, c]) {
       assert.equal(h.source, "seed");
-      /* Seed asli repo: 905 baris, baris pertama Unilever. */
-      assert.equal(h.companies.length, 905);
+      /* Seed asli repo: 1024 baris, baris pertama Unilever. */
+      assert.equal(h.companies.length, 1024);
       assert.equal(h.companies[0].perusahaan, "Unilever Indonesia");
-      assert.equal(h.seedDate, "2026-11-25");
+      assert.equal(h.seedDate, "2026-11-29");
     }
     /* Panggilan berikutnya mencoba lagi, bukan mendapat seed lama
      * yang tersimpan. */
