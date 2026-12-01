@@ -57,7 +57,7 @@ jobs:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: node scripts/backup-firestore.mjs --out backups/$(date -u +%Y-%m-%d)
       - name: Unggah cadangan sebagai artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: firestore-backup
           path: web/backups/
