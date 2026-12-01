@@ -112,7 +112,7 @@ jobs:
           # isi sebelum menghapus; runner bersifat sekali-pakai).
           shred -u "$JSON_FILE"
       - name: Unggah ekspor terenkripsi sebagai artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: auth-export-encrypted
           path: web/auth-exports/run/*.gpg
