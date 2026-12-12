@@ -304,10 +304,10 @@ describe("varian OrSeed saat Firestore gagal (QA-07)", () => {
     const targets = await getTargetsOrSeed();
     const categories = await getCategoriesOrSeed();
     const stats = await getStatsOrSeed();
-    /* Seed asli repo: 1324 baris. */
-    assert.equal(stats.total, 1324);
+    /* Seed asli repo: 1350 baris. */
+    assert.equal(stats.total, 1350);
     assert.ok(targets.length > 0);
-    assert.ok(targets.length < 1324);
+    assert.ok(targets.length < 1350);
     for (const c of targets) assert.equal(c.status, "Ada lowongan");
     assert.ok(categories.length > 0);
     assert.ok(categories.includes("Retail"));
